@@ -1,0 +1,155 @@
+Overall Goal
+Goal: Build a YouTube-style technical development home/landing page (for code, automation, dev content) using only HTML + CSS (no JavaScript), focusing on:
+Clear content hierarchy (hero, featured videos/playlists, categories).
+Strong visual design and branding.
+Fully responsive layout using modern CSS (flexbox/grid, no JS).
+
+1. Define Content & Structure (No Code Yet)
+Clarify audience:
+Target: developers, automation engineers, people learning dev tooling.
+Tone: professional, clean, slightly opinionated/technical.
+Decide main sections:
+Header: logo/brand name, navigation (Home, Topics, Playlists, About, Contact).
+Hero: short headline + subheadline + “Start here” button (non-functional, just a link target).
+Featured content row: 3–6 “cards” (thumbnail, title, short description, tag like “Automation”, “DevOps”).
+Topic/category sections:
+E.g. “Automation & CI/CD”, “Backend Engineering”, “Dev Tools & Productivity”.
+Each has multiple video cards or playlist cards.
+Newsletter/CTA strip: text inviting users to subscribe or follow (form can be non-functional, or action goes to a simple mailto: link).
+Footer: copyright, simple links (GitHub, LinkedIn, contact).
+Decide static data:
+Come up with ~12–18 sample “videos” or “series” with titles + short descriptions + tags + durations.
+
+2. Plan Files & Naming
+HTML files:
+index.html: main landing page.
+(Optional) about.html, contact.html: simple secondary pages linked from nav.
+CSS files:
+styles.css: global base styles + layout + components.
+(Optional) theme.css: variables (colors, typography) if you want to keep things clean, imported into styles.css.
+Assets:
+/images/: placeholder thumbnails (can be solid color images with text).
+/fonts/ (optional): custom font files or just use system fonts / Google Fonts via <link>.
+
+3. Visual Design System (CSS-Only Strategy)
+Color system:
+Background: dark or off-white (decide early).
+Primary accent: highlight color for buttons and active states (e.g. blue, green).
+Secondary accent: for tags and category labels.
+Text colors: high contrast (light on dark or vice versa).
+Typography:
+Choose 1–2 fonts: heading font and body font.
+Define font scale: h1 > h2 > h3 with consistent sizes and line-height.
+Spacing system:
+Define a base spacing unit (e.g. 4px or 8px) and use multiples for margins/padding.
+Components (CSS building blocks):
+Navbar: horizontal layout, logo left, links right, sticky at top (using position: sticky).
+Hero section: two-column layout (text + thumbnail/illustration) that stacks on mobile.
+Video card:
+Thumbnail area.
+Title.
+Short description.
+Tag chips (e.g. “Automation”, “Beginner”).
+Meta info (duration, difficulty).
+Section header: title + optional “View all” link.
+Tag chips: pill shapes with background color and rounded corners.
+Buttons/CTAs: primary and secondary button styles, hover focus states (CSS only).
+CSS architecture:
+Use BEM-style classes or clearly named utility classes (e.g. section-heading, card, card__title, tag, grid-3).
+Avoid deeply nested selectors to keep CSS maintainable.
+
+4. Layout & Responsiveness Plan (No JS)
+Layout tools:
+Use CSS Grid for overall page sections and video grids.
+Use Flexbox for rows (nav, card content alignment, hero columns).
+Responsive breakpoints (approximate):
+Large (≥ 1024px):
+Multi-column video grids (e.g. 4 cards per row).
+Wide hero with side-by-side layout.
+Medium (768–1023px):
+2–3 columns in video sections.
+Hero might still be side-by-side or stack depending on design.
+Small (< 768px):
+Single column layout.
+Nav collapses into a simple vertical stack (still no JS, just always-visible links in a column).
+Cards full-width.
+CSS strategies (no JS):
+Use media queries for breakpoints.
+Use relative units (rem, %, vw) for flexible sizing.
+Use max-width containers to avoid overly wide text (e.g. limit main content width).
+Use CSS-only hover/focus styles for interactivity (color shifts, shadows, slight transforms).
+
+5. Accessibility & Semantics Strategy
+Semantic HTML:
+Use: header, nav, main, section, article, footer, h1–h3, ul/li.
+Structure:
+One h1 for page title (e.g. “Code-Driven Automation Hub”).
+h2 for main sections (“Featured”, “Automation & CI/CD”).
+Keyboard & screen reader considerations:
+Ensure all interactive elements are <a> or <button> (even if they don’t do much).
+High-contrast text and visible focus outlines (don’t remove focus styles).
+Image handling:
+Provide alt text for thumbnails; if purely decorative, use empty alt="".
+
+6. Concrete Implementation Steps
+Step 1 – Skeleton HTML:
+Create index.html with:
+Basic <html>, <head>, <body>.
+Link to styles.css.
+Add empty structural blocks in order: header → hero → featured → categories → CTA → footer (just container elements and headings; no detailed content yet).
+Step 2 – Fill in static content:
+Add real text:
+Brand name, tagline, hero heading/subheading, CTAs.
+3–6 featured “videos” (titles, descriptions, tags).
+Category sections and cards (titles, descriptions).
+Use placeholder links (e.g. href="#automation").
+Step 3 – Base CSS (reset + typography + colors):
+Define global reset/normalize styles.
+Set body font, background color, text color.
+Define heading sizes, links default styles, global spacing rules.
+Step 4 – Layout CSS (grid & flex):
+Style header/nav (horizontal flex, spacing).
+Style hero (flex or grid; two columns on desktop, stacked on mobile).
+Style main content width and section spacing.
+Create reusable grid classes for cards (e.g. 3–4 columns).
+Step 5 – Card & component styling:
+Style video cards: border radius, thumbnail aspect ratio, text spacing, tags, meta.
+Style section headers (line, icon, or subtle accent).
+Style primary/secondary buttons and CTA strip.
+Step 6 – Responsiveness:
+Add media queries to adjust:
+Font sizes.
+Number of columns.
+Padding/margins.
+Hero layout and nav layout.
+Step 7 – Polish & accessibility:
+Review color contrast (use an online contrast checker).
+Ensure hover and focus styles are clear and consistent.
+Clean up CSS (remove unused rules, group related styles).
+
+7. Tools & Workflow (Still HTML/CSS Only)
+Editor: Cursor (your current environment).
+Design reference tools:
+Dribbble, Behance, or Figma templates for design inspiration (no need to implement, just visual guides).
+Validation tools:
+HTML validator (online) to check for structural issues.
+CSS validator to catch syntax errors.
+Responsive testers (browser dev tools, mobile device simulator).
+Contrast checker for accessibility.
+Versioning & sharing:
+Optional: Git + GitHub repo for the project.
+Hosting options for sharing:
+GitHub Pages or Netlify (static hosting – just point to index.html and styles.css).
+Share the URL to others as your “YouTube-style dev home page”.
+
+8. Sharable “Mini-Roadmap” (Short Version)
+You can paste this short checklist at the top of Project_assist:
+[ ] Define sections: Header, Hero, Featured, Categories, CTA, Footer.
+[ ] Create files: index.html, styles.css, images/….
+[ ] Build HTML skeleton with semantic structure and sample content.
+[ ] Establish design system: colors, fonts, spacing, card pattern, buttons.
+[ ] Implement CSS layout using flexbox/grid for nav, hero, and video grids.
+[ ] Add responsive breakpoints for desktop, tablet, mobile.
+[ ] Refine accessibility: headings hierarchy, alt text, focus outlines, contrast.
+[ ] Host static site (GitHub Pages/Netlify) and share the public link.
+If you’d like, next I can help you design the exact section-by-section content (headlines, example video titles, tags, and text) before you start implementing.

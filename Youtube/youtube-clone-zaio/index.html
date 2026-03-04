@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <!-- Document Head: metadata, fonts, favicon, stylesheet -->
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://www.youtube.com">
+    <link rel="preconnect" href="https://www.youtube-nocookie.com">
+    <link rel="preconnect" href="https://i.ytimg.com">
+    <!---Matrial Icons for website (e.g search icon)-->
+      <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <title>YouTube</title>
+    <!-----Favicon-->
+    <link rel="shortcut icon" href="https://www.youtube.com/s/desktop/18bfd1c0/img/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="https://www.youtube.com/s/desktop/18bfd1c0/img/favicon_32x32.png" sizes="32x32">
+    <link rel="icon" href="https://www.youtube.com/s/desktop/18bfd1c0/img/favicon_48x48.png" sizes="48x48">
+    <link rel="icon" href="https://www.youtube.com/s/desktop/18bfd1c0/img/favicon_96x96.png" sizes="96x96">
+    <link rel="icon" href="https://www.youtube.com/s/desktop/18bfd1c0/img/favicon_144x144.png" sizes="144x144">
+  </head>
+
+    <!-- Page Body: top navigation, sidebar, and main feed -->
+<body>
+    <input type="checkbox" id="theme-toggle-input" class="theme-toggle-input" aria-label="Toggle dark mode">
+    <div class="page-shell">
+        <!-- Top Navigation Bar -->
+<div class="navbar">
+      <div class="nav-left">
+        <button class="icon-btn" type="button" aria-label="Menu">
+          <i class="material-icons">menu</i>
+        </button>
+        <div class="logo">
+          <img src="https://www.vectorlogo.zone/logos/youtube/youtube-ar21.svg" alt="YouTube logo">
+          <span class="country-code">ZA</span>
+        </div>
+      </div>
+
+      <div class="searchbar">
+        <form class="search">
+          <input type="text" placeholder="Search" />
+          <button type="button" aria-label="Search"><i class="material-icons">search</i></button>
+        </form>
+        <button class="icon-btn mic-btn" type="button" aria-label="Voice search">
+          <i class="material-icons">keyboard_voice</i>
+        </button>
+      </div>
+
+      <div class="navigation-icons">
+        <button class="create-btn" type="button">
+          <i class="material-icons">add</i>
+          Create
+        </button>
+        <button class="icon-btn notification-btn" type="button" aria-label="Notifications">
+          <img src="Resources/Notification.svg" alt="Notifications" class="nav-svg-icon">
+        </button>
+        <label class="icon-btn" for="theme-toggle-input" aria-label="Toggle dark mode">
+          <i class="material-icons">dark_mode</i>
+        </label>
+        <div class="avatar">R</div>
+      </div>
+    </div>
+        <!-- Main Layout: sidebar + content feed -->
+<div class="mainbody">
+            <!-- Left Sidebar Navigation -->
+<div class="categories">
+          <div class="category-section">
+              <span class="category active">
+                  <i class="material-icons">home</i>
+                  Home
+              </span>
+              <span class="category">
+                  <img src="Resources/Shorts.svg" alt="Shorts" class="shorts-icon">
+                  Shorts
+              </span>
+          </div>
+         
+          <div class="category-section">
+              <p class="category_heading section-heading-style section-heading-row">
+                  <span>Subscriptions</span>
+                  <i class="material-icons heading-chevron" aria-hidden="true">chevron_right</i>
+              </p>
+              <a class="category category-link" href="https://www.youtube.com/@zaiotech" target="_blank" rel="noopener noreferrer">
+                  <img src="https://yt3.ggpht.com/IkYhbAbSKvy-EzdsDQy61LG1jR9a3TDTdBt94AHaUnQusAUbkJYxhaVTQkBUXMa7V6YOE311Vg=s88-c-k-c0x00ffffff-no-rj" alt="Zaio channel picture" class="subscription-avatar">
+                    <span class="subscription-name">Zaio</span>
+              </a>
+              <a class="category category-link" href="https://www.youtube.com/@SamDeepOfficial" target="_blank" rel="noopener noreferrer">
+                  <img src="https://yt3.ggpht.com/y0epLAGHen3qwJVWoEkBIA5YeSFuhkljPH8VdwAoPbzJNO6mpDuVAoSNbYXBrg6MQiHPkO9yxTM=s88-c-k-c0x00ffffff-no-rj" alt="Sam Deep channel picture" class="subscription-avatar">
+                    <span class="subscription-name">Sam Deep</span>
+              </a>
+              <a class="category category-link" href="https://www.youtube.com/@PelsSe7entxxn" target="_blank" rel="noopener noreferrer">
+                  <img src="https://yt3.ggpht.com/EuMxS7cWKzuOPR2KCII1DXNv1uUJ58S8gl7I9anss4KpHkAoU1HeIIDkh4mwcLhnL6W2iGp70Q=s88-c-k-c0x00ffffff-no-rj" alt="That Boi Coda Blu channel picture" class="subscription-avatar">
+                    <span class="subscription-name">That Boi Coda Blu</span>
+              </a>
+              <a class="category category-link" href="https://www.youtube.com/@UNCLEWAFFLES" target="_blank" rel="noopener noreferrer">
+                  <img src="https://yt3.ggpht.com/UBN47LCrpZcPuY2RzHsOt2Da_5sK8lVUziKF1afCBcNs0l9zYWRDdxR_SkHsK9kE3CzDDvfI6SU=s88-c-k-c0x00ffffff-no-rj" alt="Uncle Waffels channel picture" class="subscription-avatar">
+                    <span class="subscription-name">Uncle Waffels</span>
+              </a>
+               <a class="category category-link" href="https://www.youtube.com/@udacityvideos348" target="_blank" rel="noopener noreferrer">
+                  <img src="https://yt3.ggpht.com/ytc/AIdro_lvYd91bEZViejX2AYtk-zhaNAqFBjqpzvgaziqd12MAw=s88-c-k-c0x00ffffff-no-rj" alt="Udacity Videos channel picture" class="subscription-avatar">
+                    <span class="subscription-name">Udacity Videos</span>
+              </a>
+               <a class="category category-link" href="https://www.youtube.com/@thandosoftwaredev" target="_blank" rel="noopener noreferrer">
+                  <img src="https://yt3.ggpht.com/FgpZ_RUgTpVvNVaDYSufGUCQmBZz9udPFM21E0muE0vYzPat-zYfgBYRpym5HycUe-xhQWdl=s88-c-k-c0x00ffffff-no-rj" alt="Mr Ndlovu channel picture" class="subscription-avatar">
+                    <span class="subscription-name">Mr Ndlovu</span>
+              </a>
+              <span class="category">
+                  <i class="material-icons">expand_more</i>
+                  Show more
+              </span>
+          </div>
+
+           <div class="category-section">
+             <p class="category_heading section-heading-style section-heading-row">
+                  <span>You</span>
+                  <i class="material-icons heading-chevron" aria-hidden="true">chevron_right</i>
+             </p>
+              <a class="category category-link" href="https://www.youtube.com/feed/history" target="_blank" rel="noopener noreferrer">
+                  <i class="material-icons">history</i>
+                  <span class="sidebar-item-text">History</span>
+              </a>
+               
+              <a class="category category-link" href="https://www.youtube.com/feed/playlists" target="_blank" rel="noopener noreferrer">
+                  <i class="material-icons">playlist_play</i>
+                  <span class="sidebar-item-text">Playlists</span>
+              </a>
+
+              <a class="category category-link" href="https://www.youtube.com/playlist?list=WL" target="_blank" rel="noopener noreferrer">
+                  <i class="material-icons">watch_later</i>
+                  <span class="sidebar-item-text">Watch later</span>
+              </a>
+
+             <a class="category category-link" href="https://www.youtube.com/playlist?list=LL" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/liked.Videos.svg" alt="Liked videos" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">Liked videos</span>
+              </a>
+
+              <a class="category category-link" href="https://studio.youtube.com/channel/UCi4DrYBp5HRrPFdxk3tb08w/videos" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/Your.Videos.svg" alt="Your videos" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">Your videos</span>
+              </a>
+
+              <a class="category category-link" href="https://www.youtube.com/feed/downloads" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/Download.svg" alt="Downloads" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">Downloads</span>
+              </a>
+          </div>
+
+           <div class="category-section">
+            <p class="category_heading">Explore</p>
+              <a class="category category-link" href="https://www.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/Youtube. Music.svg" alt="Music" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">Music</span>
+              </a>
+              <a class="category category-link" href="https://www.youtube.com/gaming" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/Gaming.svg" alt="Gaming" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">Gaming</span>
+              </a>
+              <a class="category category-link" href="https://www.youtube.com/channel/UCYfdidRxbB8Qhf0Nx7ioOYw" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/News.svg" alt="News" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">News</span>
+              </a>
+             
+              <span class="category">
+                  <i class="material-icons">expand_more</i>
+                  <span class="sidebar-item-text">Show more</span>
+              </span>
+           </div>
+
+          <div class="category-section">
+            <p class="category_heading section-heading-style">More from YouTube</p>
+              <a class="category category-link" href="https://www.youtube.com/premium" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/Youtube.Prem.svg" alt="YouTube Premium" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">YouTube Premium</span>
+              </a>
+              <a class="category category-link" href="https://studio.youtube.com/" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/Youtube.Studio.svg" alt="YouTube Studio" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">YouTube Studio</span>
+              </a>
+              
+              <a class="category category-link" href="https://music.youtube.com/" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/Youtube. Music.svg" alt="YouTube Music" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">YouTube Music</span>
+              </a>
+              <a class="category category-link" href="https://www.youtubekids.com/?source=youtube_web" target="_blank" rel="noopener noreferrer">
+                  <img src="Resources/Youtube.Kids.svg" alt="YouTube Kids" class="sidebar-svg-icon">
+                  <span class="sidebar-item-text">YouTube Kids</span>
+              </a>
+          </div>
+
+          <div class="category-section">
+              <a class="category category-link" href="https://www.youtube.com/account" target="_blank" rel="noopener noreferrer">
+                  <i class="material-icons">settings</i>
+                  <span class="sidebar-item-text">Settings</span>
+              </a>
+              <a class="category category-link" href="https://www.youtube.com/reporthistory" target="_blank" rel="noopener noreferrer">
+                  <i class="material-icons">history</i>
+                  <span class="sidebar-item-text">Report issue</span>
+              </a>
+              <span class="category">
+                  <i class="material-icons">help</i>
+                  <span class="sidebar-item-text">Help</span>
+              </span>
+              <span class="category">
+                  <i class="material-icons">feedback</i>
+                  <span class="sidebar-item-text">Send Feedback</span>
+              </span>
+          </div>
+          
+          <div class="cagories-footer">
+              <div class="footer-section">
+                  <span>About</span>
+                  <span>Press</span>
+                  <span>Copyright</span>
+                  <span>Contact Us</span>
+                  <span>Creator</span>
+                  <span>Advertise</span>
+                  <span>Developers</span>
+              </div>
+              <div class="footer-section">
+                  <span>Terms</span>
+                  <span>Privacy</span>
+                  <span>Policy & Safety</span>
+                  <span>How YouTube works</span>
+                  <span>Test new features</span>
+              </div>
+              <span class="copyright">&copy; 2021 Zaio YouTube Clone</span>
+          </div>
+      </div>
+            <!-- Main Content Feed -->
+<div class="videos">
+          <!-----Feature created with AI Assistant-->
+                    <!-- Horizontal Category Filters -->
+<div class="top-filters">
+              <input class="chips-pos" type="radio" name="chips-pos" id="chips-pos-1" checked>
+              <input class="chips-pos" type="radio" name="chips-pos" id="chips-pos-2">
+              <input class="chips-pos" type="radio" name="chips-pos" id="chips-pos-3">
+              <input class="chips-pos" type="radio" name="chips-pos" id="chips-pos-4">
+
+              <label class="chip-scroll-btn chip-scroll-left chip-left-1" for="chips-pos-1" aria-label="Scroll chips left">
+                  <i class="material-icons">chevron_left</i>
+              </label>
+              <label class="chip-scroll-btn chip-scroll-left chip-left-2" for="chips-pos-1" aria-label="Scroll chips left">
+                  <i class="material-icons">chevron_left</i>
+              </label>
+              <label class="chip-scroll-btn chip-scroll-left chip-left-3" for="chips-pos-2" aria-label="Scroll chips left">
+                  <i class="material-icons">chevron_left</i>
+              </label>
+              <label class="chip-scroll-btn chip-scroll-left chip-left-4" for="chips-pos-3" aria-label="Scroll chips left">
+                  <i class="material-icons">chevron_left</i>
+              </label>
+
+              <div class="chips-window">
+              <div class="chips-track" id="chips-track">
+                  <span id="chip-start" class="chip-anchor" aria-hidden="true"></span>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">All</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Music</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Live</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Podcasts</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Religious recitation</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Mixes</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Laptops</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Study Skills</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Playlists</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Arabic music</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">African music</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Sketch comedy</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Soundtrack</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Presentions</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Belief</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Science</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Animated Films</span></button>
+                  <button class="filter-chip" type="button"><span class="filter-chip-text">Zaio</span></button>
+                  <button class="filter-chip active" type="button"><span class="filter-chip-text">New to you</span></button>
+                  <span id="chip-end" class="chip-anchor" aria-hidden="true"></span>
+              </div>
+              </div>
+
+              <label class="chip-scroll-btn chip-scroll-right chip-right-1" for="chips-pos-2" aria-label="Scroll chips right">
+                  <i class="material-icons">chevron_right</i>
+              </label>
+              <label class="chip-scroll-btn chip-scroll-right chip-right-2" for="chips-pos-3" aria-label="Scroll chips right">
+                  <i class="material-icons">chevron_right</i>
+              </label>
+              <label class="chip-scroll-btn chip-scroll-right chip-right-3" for="chips-pos-4" aria-label="Scroll chips right">
+                  <i class="material-icons">chevron_right</i>
+              </label>
+              <label class="chip-scroll-btn chip-scroll-right chip-right-4" for="chips-pos-4" aria-label="Scroll chips right">
+                  <i class="material-icons">chevron_right</i>
+              </label>
+          </div>                    <!-- Video Card Grid -->
+<div class="video-grid">
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=5hTAg2ThHAo" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/5hTAg2ThHAo/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/5hTAg2ThHAo?autoplay=1&mute=1&controls=0&loop=1&playlist=5hTAg2ThHAo&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                         <img src="https://yt3.googleusercontent.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s88-c-k-c0x00ffffff-no-rj" alt="">
+                        </div>
+                      <div class="video-details">
+                          <p>I Spent 30 Days Exploring All Of Africa!</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>IShowSpeed</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>3,207,740 views</span>
+                          <span>.</span>
+                          <span>Feb 22, 2026</span>
+                        </div>
+                    </div>
+                    </div>
+                  </div>
+              </div>
+<div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=ObqHKHoSE5Y&t=5s" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/ObqHKHoSE5Y/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/ObqHKHoSE5Y?start=5&autoplay=1&mute=1&controls=0&loop=1&playlist=ObqHKHoSE5Y&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                         <img src="https://yt3.googleusercontent.com/a_1U9tYmozHPhZhsLiqqQ_XcYbhlmG_X1fsTdBWAHBjLmRN0haiv1xa_owiit7p8xyKDlMF1LXw=s88-c-k-c0x00ffffff-no-rj" alt="">
+                        </div>
+                      <div class="video-details">
+                          <p>Samsung S26 Ultra Hands on - What's ACTUALLY New?</p>
+                          <div class="posted-by">
+                                                    <span class="channel-line">
+                            <span>Mrwhosetheboss</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>3,708,724 views</span>
+                          <span>.</span>
+                          <span>Feb 25, 2026</span>
+                        </div>
+                    </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=DW-00ckCAPI&pp=ugUEEgJlbtIHCQm-CgGHKiGM7w%3D%3D" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/DW-00ckCAPI/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/DW-00ckCAPI?autoplay=1&mute=1&controls=0&loop=1&playlist=DW-00ckCAPI&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/pgWMY0cZBP8ThclBPzgeEiCSQyWnDjQw0YZDzsUWz0TMozlq7GDwNr6msV-akYS96uaZ9rVqNeA=s88-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Life of Prophet Muhammad - The World's First AI-Visualized Sirah Series! - O Messenger | Ep. 1</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Towards Eternity</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>5M views</span>
+                          <span>.</span>
+                          <span>Premiered Feb 19, 2026</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+	                            <!-- Shorts Shelf -->
+<section class="shorts-shelf" aria-label="Shorts">
+	                  <div class="shorts-shelf-header">
+                      <div class="shorts-shelf-title">
+                          <img src="Resources/Shorts.svg" alt="Shorts" class="shorts-shelf-icon">
+                          <span>Shorts</span>
+                      </div>
+                      <button class="shorts-more-btn" type="button" aria-label="More Shorts options">
+                          <i class="material-icons">more_vert</i>
+                      </button>
+                  </div>
+                  <div class="shorts-grid">
+                      <article class="short-card">
+                          <div class="short-media preview-short">
+                              <img src="https://i.ytimg.com/vi/pAWw6Ao5tr4/oar2.jpg" alt="Short video 1">
+                              <iframe
+                                  src="https://www.youtube.com/embed/pAWw6Ao5tr4?autoplay=1&mute=1&controls=0&loop=1&playlist=pAWw6Ao5tr4&modestbranding=1&rel=0"
+                                  title="Short preview"
+                                  loading="eager"
+                                  allow="autoplay; encrypted-media; picture-in-picture"
+                                  referrerpolicy="strict-origin-when-cross-origin">
+                              </iframe>
+                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>This is your sign to take control of your career</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                  </button>
+                              </div>
+                              <p>547 views</p>
+                          </div>
+                      </article>
+                      <article class="short-card">
+                          <div class="short-media preview-short">
+                              <img src="https://i.ytimg.com/vi/gMwbhxs4f_8/oar2.jpg" alt="Short video 5">
+                              <iframe
+                                  src="https://www.youtube.com/embed/gMwbhxs4f_8?autoplay=1&mute=1&controls=0&loop=1&playlist=gMwbhxs4f_8&modestbranding=1&rel=0"
+                                  title="Short preview"
+                                  loading="eager"
+                                  allow="autoplay; encrypted-media; picture-in-picture"
+                                  referrerpolicy="strict-origin-when-cross-origin">
+                              </iframe>
+                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>Top 8 fastest programming languages in 2026</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                </button>
+                              </div>
+                              <p>7.7M views</p>
+                          </div>
+                      </article>
+                      <article class="short-card">
+                          <div class="short-media preview-short">
+                              <img src="https://i.ytimg.com/vi/Ah_LMYqd2CE/oar2.jpg" alt="Short video 3">
+                              <iframe
+                                  src="https://www.youtube.com/embed/Ah_LMYqd2CE?autoplay=1&mute=1&controls=0&loop=1&playlist=Ah_LMYqd2CE&modestbranding=1&rel=0"
+                                  title="Short preview"
+                                  loading="eager"
+                                  allow="autoplay; encrypted-media; picture-in-picture"
+                                  referrerpolicy="strict-origin-when-cross-origin">
+                              </iframe>
+                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>Odyssey assessment tips to pass first time</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                  </button>
+                              </div>
+                              <p>6.9K views</p>
+                          </div>
+                      </article>
+                      <article class="short-card">
+                          <div class="short-media preview-short">
+                              <img src="https://i.ytimg.com/vi/k3VM33Itr6E/oar2.jpg" alt="Short video 4">
+                              <iframe
+                                  src="https://www.youtube.com/embed/k3VM33Itr6E?autoplay=1&mute=1&controls=0&loop=1&playlist=k3VM33Itr6E&modestbranding=1&rel=0"
+                                  title="Short preview"
+                                  loading="eager"
+                                  allow="autoplay; encrypted-media; picture-in-picture"
+                                  referrerpolicy="strict-origin-when-cross-origin">
+                              </iframe>
+                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>A truly manly lunch 🤤🍖🔥 #food #top #shorts #meat</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                  </button>
+                              </div>
+                              <p>3.6M views</p>
+                          </div>
+                      </article>
+                      <article class="short-card">
+                          <div class="short-media preview-short">
+                              <img src="https://i.ytimg.com/vi/XsmLyzsJ30I/oar2.jpg" alt="Short video 8">
+                              <iframe
+                                  src="https://www.youtube.com/embed/XsmLyzsJ30I?autoplay=1&mute=1&controls=0&loop=1&playlist=XsmLyzsJ30I&modestbranding=1&rel=0"
+                                  title="Short preview"
+                                  loading="eager"
+                                  allow="autoplay; encrypted-media; picture-in-picture"
+                                  referrerpolicy="strict-origin-when-cross-origin">
+                              </iframe>
+                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>Building a 3D car game with only 3K lines</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                  </button>
+                              </div>
+                              <p>1.4M views</p>
+                          </div>
+                      </article>
+                  </div>
+              </section>
+
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=Vur7Mdmq3IE&pp=0gcJCb4KAYcqIYzv" target="_blank" rel="noopener noreferrer">
+                      <img src="https://i.ytimg.com/vi/Vur7Mdmq3IE/hqdefault.jpg" alt="">
+                      <iframe class="hover-preview" src="https://www.youtube.com/embed/Vur7Mdmq3IE?autoplay=1&mute=1&controls=0&loop=1&playlist=Vur7Mdmq3IE&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.googleusercontent.com/x6JJKihyQ7GZK_hZSINXM_XCESJ-rDMEFipi43v9khr9dR2Fp25ifUQrl-RzpFICbLh4Rf8O-oo=s900-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Vetkoek Paleis 1996 Full HD &#x1F4FA; Season 6 Part 1 &#x2764;&#xFE0F; Vetkoek Paleis Full Episodes HD</p>
+                          <div class="posted-by">
+                          <span>Mala</span>
+                        <div class="views-date">
+                          <span>134K views</span>
+                          <span>.</span>
+                          <span>4 months ago</span>
+                        </div>
+                      </div>
+                    </div>  
+                  </div>
+              </div>
+
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://youtu.be/edsJXiGJzAk" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/edsJXiGJzAk/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/edsJXiGJzAk?autoplay=1&mute=1&controls=0&loop=1&playlist=edsJXiGJzAk&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.googleusercontent.com/SFNTVLbdEiBFVLfQgub-7zMf2xDsbGcbgRj0-eUWZP_NoTIAOQ0WudaisVM5h33jP_43M8vq=s900-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Say the Words on Beat challenge | Level 1-5 | Easy to insane</p>
+                          <div class="posted-by">
+                          <span>Zyphorhythm</span>
+                        <div class="views-date">
+                          <span>456 views</span>
+                          <span>.</span>
+                          <span>1 year ago</span>
+                        </div>
+                      </div>
+                    </div>  
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://youtu.be/N2gAczsoGJw?t=4" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/N2gAczsoGJw/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/N2gAczsoGJw?autoplay=1&mute=1&controls=0&loop=1&playlist=N2gAczsoGJw&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/iW5Mnw7n-rQgqTgpzP8YcBGueZJod4lVzoZGDzYD33558RbbXIxUqYin2qmeAIWrK8G-ZzxF7Xk=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Bear In The Clouds | Grizzy &amp; the lemmings | 30' Compilation | Cartoon for Kids</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Grizzy &amp; les Lemmings</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>1.2M views</span>
+                          <span>.</span>
+                          <span>2 months ago</span>
+                        </div>
+                      </div>
+                    </div>  
+                  </div>
+              </div>
+              <section class="shorts-shelf" aria-label="Shorts">
+                  <div class="shorts-shelf-header">
+                      <div class="shorts-shelf-title">
+                          <img src="Resources/Shorts.svg" alt="Shorts" class="shorts-shelf-icon">
+                          <span>Shorts</span>
+                      </div>
+                      <button class="shorts-more-btn" type="button" aria-label="More Shorts options">
+                          <i class="material-icons">more_vert</i>
+                      </button>
+                  </div>
+	                  <div class="shorts-grid">
+	                      <article class="short-card">
+	                          <div class="short-media preview-short">
+	                              <img src="https://i.ytimg.com/vi/M9tGnGr3-JA/oar2.jpg" alt="Short video 1">
+	                              <iframe
+	                                  src="https://www.youtube.com/embed/M9tGnGr3-JA?autoplay=1&mute=1&controls=0&loop=1&playlist=M9tGnGr3-JA&modestbranding=1&rel=0"
+	                                  title="Short preview"
+	                                  loading="eager"
+	                                  allow="autoplay; encrypted-media; picture-in-picture"
+	                                  referrerpolicy="strict-origin-when-cross-origin">
+	                              </iframe>
+	                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>What Laptop to Get In 2024</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                  </button>
+                              </div>
+                              <p>20M views</p>
+                          </div>
+                      </article>
+	                      <article class="short-card">
+	                          <div class="short-media preview-short">
+	                              <img src="https://i.ytimg.com/vi/3RVbJb0cZfM/oar2.jpg" alt="Short video 2">
+	                              <iframe
+	                                  src="https://www.youtube.com/embed/3RVbJb0cZfM?autoplay=1&mute=1&controls=0&loop=1&playlist=3RVbJb0cZfM&modestbranding=1&rel=0"
+	                                  title="Short preview"
+	                                  loading="eager"
+	                                  allow="autoplay; encrypted-media; picture-in-picture"
+	                                  referrerpolicy="strict-origin-when-cross-origin">
+	                              </iframe>
+	                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>Top 8 fastest programming languages in 2026</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                  </button>
+                              </div>
+                              <p>7.7M views</p>
+                          </div>
+                      </article>
+	                      <article class="short-card">
+	                          <div class="short-media preview-short">
+	                              <img src="https://i.ytimg.com/vi/cFRxA-bof5o/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCdS4kLRIX9WzrO9ZLXY3HVHQRXDA&usqp=CCk" alt="Short video 3">
+	                              <iframe
+	                                  src="https://www.youtube.com/embed/6a1dknIcaVw?autoplay=1&mute=1&controls=0&loop=1&playlist=6a1dknIcaVw&modestbranding=1&rel=0"
+	                                  title="Short preview"
+	                                  loading="eager"
+	                                  allow="autoplay; encrypted-media; picture-in-picture"
+	                                  referrerpolicy="strict-origin-when-cross-origin">
+	                              </iframe>
+	                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>Odyssey assessment tips to pass first time</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                  </button>
+                              </div>
+                              <p>6.9K views</p>
+                          </div>
+                      </article>
+	                      <article class="short-card">
+	                          <div class="short-media preview-short">
+	                              <img src="https://i.ytimg.com/vi/-mI5BpUv1-Y/oar2.jpg" alt="Short video 4">
+	                              <iframe
+	                                  src="https://www.youtube.com/embed/-mI5BpUv1-Y?autoplay=1&mute=1&controls=0&loop=1&playlist=-mI5BpUv1-Y&modestbranding=1&rel=0"
+	                                  title="Short preview"
+	                                  loading="eager"
+	                                  allow="autoplay; encrypted-media; picture-in-picture"
+	                                  referrerpolicy="strict-origin-when-cross-origin">
+	                              </iframe>
+	                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>Even on Valentine’s Day, my heart still belongs to the code. 💻❤️ #devlife #valentinesday</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                  </button>
+                              </div>
+                              <p>667 views</p>
+                          </div>
+                      </article>
+	                      <article class="short-card">
+	                          <div class="short-media preview-short">
+	                              <img src="https://i.ytimg.com/vi/cMAG7055Oec/oar2.jpg" alt="Short video 8">
+	                              <iframe
+	                                  src="https://www.youtube.com/embed/cMAG7055Oec?autoplay=1&mute=1&controls=0&loop=1&playlist=cMAG7055Oec&modestbranding=1&rel=0"
+	                                  title="Short preview"
+	                                  loading="eager"
+	                                  allow="autoplay; encrypted-media; picture-in-picture"
+	                                  referrerpolicy="strict-origin-when-cross-origin">
+	                              </iframe>
+	                          </div>
+                          <div class="short-card-info">
+                              <div class="short-card-title-row">
+                                  <h4>Building a 3D car game with only 3K lines</h4>
+                                  <button class="short-menu-btn" type="button" aria-label="More options">
+                                      <i class="material-icons">more_vert</i>
+                                  </button>
+                              </div>
+                              <p>1.4M views</p>
+                          </div>
+                      </article>
+                  </div>
+              </section>
+
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=eqSICYM-Da8" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/eqSICYM-Da8/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/eqSICYM-Da8?autoplay=1&mute=1&controls=0&loop=1&playlist=eqSICYM-Da8&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/tJRYAUEJYaCsGXrxBzd-BWxa76K78Dc4mg0KWo8jw10Na5xb2AhtCDi881VlkU_8ET8r2ogk=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>HOUSE OF ZWIDE 02 MARCH 2026 | ONA AND MARIA ARE NOT TAKING ISAAC'S ARTEST VERY WELL.</p>
+                          <div class="posted-by">
+                          <span>Sanelyf Channel</span>
+                        <div class="views-date">
+                          <span>172 views</span>
+                          <span>.</span>
+                          <span>8 days ago</span>
+                        </div>
+                      </div>
+                    </div>           
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=F_7iJaHu2J4&pp=ugUEEgJlbg%3D%3D" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/F_7iJaHu2J4/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/F_7iJaHu2J4?autoplay=1&mute=1&controls=0&loop=1&playlist=F_7iJaHu2J4&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/ytc/AIdro_nEx9WR5hhsa7znZ8K6wUyGqI_AjF5U68DGxB-FJ152ZK4=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Grand Theft Auto Kiambu Edition || Mkurugenzi Minisodes 12 Ep 11</p>
+                          <div class="posted-by">
+                          <span>Abel Mutua</span>
+                        <div class="views-date">
+                          <span>402K views</span>
+                          <span>.</span>
+                          <span>3 weeks ago</span>
+                        </div>
+                      </div>
+                    </div>  
+                  </div>
+              </div>
+
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=IXzbZaYccbY&pp=0gcJCb4KAYcqIYzv" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/IXzbZaYccbY/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/IXzbZaYccbY?autoplay=1&mute=1&controls=0&loop=1&playlist=IXzbZaYccbY&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/oroxzEPE5giQ8hUcYUFqsmVcxZjxlP0KOzgOf1prL025Q-jxmhynAtQCZn0U2c3W0BdcTvs3=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Iran War Scare | City Press | Floyd Mayweather | Siblings Maintenance | City Press Shuts Down</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>MacG</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>3.2K views</span>
+                          <span>.</span>
+                          <span>19 hours ago</span>
+                        </div>
+                      </div>
+                    </div>  
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=BCHkMexXu40&pp=ugUHEgVlbi1HQg%3D%3D" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/BCHkMexXu40/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/BCHkMexXu40?autoplay=1&mute=1&controls=0&loop=1&playlist=BCHkMexXu40&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/ytc/AIdro_lJHdeMJonsE_8LnfKtXGvhrwo2bmcbrjnuwdy_pI0bXyo=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Rafferty Coope wins KSI's GOLDEN BUZZER for MAGICAL act! | Auditions | BGT 2026</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Britain's Got Talent</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>1.5M views</span>
+                          <span>.</span>
+                          <span>19 hours ago</span>
+                        </div>
+                      </div>
+                    </div>  
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=juAqRPu4bT0" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/juAqRPu4bT0/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/juAqRPu4bT0?autoplay=1&mute=1&controls=0&loop=1&playlist=juAqRPu4bT0&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/wq569JcXOysocMHiTrGUjwnKXy2apuVHyCL9JoMx8sxDuZ_K1P9xlHHDcNC34Ld2Ps64is2ptg=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>4 Hours of SpongeBob! | @SpongeBobOfficial</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>SpongeBob SquarePants Official</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>Watch now</span>
+                        </div>
+                      </div>
+                    </div>           
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=uiVnlwf41YU" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/uiVnlwf41YU/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/uiVnlwf41YU?autoplay=1&mute=1&controls=0&loop=1&playlist=uiVnlwf41YU&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/mfpHqmWWPNIN1B-ex0Fm7Nqey8AmIuQc-2dUugohr6DCN3TSZMlijAZ1RfVNyg5FOEkprKU0BaE=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Uyajola99 - 01 March 2026 Full Recap</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>StreetView Reactions</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>21.8K views</span>
+                          <span>.</span>
+                          <span>1 day ago</span>
+                        </div>
+                      </div>
+                    </div>  
+                  </div>
+              </div>
+
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=t5muHIO3dKU&pp=ugUHEgVlbi1VUw%3D%3D" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/t5muHIO3dKU/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/t5muHIO3dKU?autoplay=1&mute=1&controls=0&loop=1&playlist=t5muHIO3dKU&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/uE6umj6hqNQR9AcOYvXUDnr7OFdhBRQbIsnOxS3nn2AzHkFNiUTwNbKeen0VJIBzU3WNOfWWnA=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>I Built a Virus for this Cocky Scammer</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Scammer Payback</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>1.1M views</span>
+                          <span>.</span>
+                          <span>2 days ago</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=pznPnWdMK0Y" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/pznPnWdMK0Y/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/pznPnWdMK0Y?autoplay=1&mute=1&controls=0&loop=1&playlist=pznPnWdMK0Y&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/jtaYDxDtMB2WZp9dOXCCcX4xuaJNkl5iEZPlzjMLuiVqkyUM851nBUArs0wDSBGIWvUfny2uYw=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Pillager vs Security Inside Bed!!</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Maizen</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>124K views</span>
+                          <span>.</span>
+                          <span>today</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=XrAoDZLZZ1g&pp=ugUEEgJlbg%3D%3D" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/XrAoDZLZZ1g/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/XrAoDZLZZ1g?autoplay=1&mute=1&controls=0&loop=1&playlist=XrAoDZLZZ1g&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/ytc/AIdro_lMiSL6eHqg2dVxvll6mVMeXo1qVak4TZ4_7mEWdobRRCk=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>1 Minute vs 10 Year Build Challenge</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>MrBeast Gaming</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>14.8M views</span>
+                          <span>.</span>
+                          <span>2 days ago</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=Y_c7RzBwi3o" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/Y_c7RzBwi3o/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/Y_c7RzBwi3o?autoplay=1&mute=1&controls=0&loop=1&playlist=Y_c7RzBwi3o&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/ytc/AIdro_nOkYixDFHCee5eELxJf3QI145ZpuHBlhjbJps3NxJJ-84=s88-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>RAGE BAITING UNIVERSITY STUDENTS</p>
+                          <div class="posted-by">
+                          <span>EB THEKID</span>
+                        <div class="views-date">
+                          <span>72.6K views</span>
+                          <span>.</span>
+                          <span>Feb 23, 2026</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=TiE2F1V841A" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/TiE2F1V841A/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/TiE2F1V841A?autoplay=1&mute=1&controls=0&loop=1&playlist=TiE2F1V841A&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/s5hlNKKDDQWjFGzYNnh8UeOW2j2w6id-cZGx7GdAA3d5Fu7zEi7ZMXEyslysuQUKigXNxtAB=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Meet iPhone 17e: A Powerful iPhone at a Great Price</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Apple</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>194K views</span>
+                          <span>.</span>
+                          <span>Mar 2, 2026</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=0koP25v7-1c" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/0koP25v7-1c/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/0koP25v7-1c?autoplay=1&mute=1&controls=0&loop=1&playlist=0koP25v7-1c&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/uRsSTL57uPu9svBF2d6ilYHqAxKR1b1_6S6l6fiqnE5p6YbNnCv6E72421lAeV4Avm5xmd2Oyg=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>1,000 Ants vs. 1,000 Ants (Rich vs. Poor)</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Aquarium Info</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>478K views</span>
+                          <span>.</span>
+                          <span>1 Mar 2026</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=4FB9hZNYYnI&pp=ugUEEgJlbg%3D%3D" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/4FB9hZNYYnI/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/4FB9hZNYYnI?autoplay=1&mute=1&controls=0&loop=1&playlist=4FB9hZNYYnI&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/ku42_ppUY-Yb4gimwl2CkF5U9vRj2PjAqLS-VxFJ2IneZgxY4w3qzocrXEi52ZPJJWJgRdGA=s68-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Would You Rather Sweet and Salty | Sweet vs Savory Food Edition | 60 Hardest Choices | Lamby Quiz</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Lamby Quiz</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>2K views</span>
+                          <span>.</span>
+                          <span>15 Feb 2026</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=Hf6wmeD4EH4" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/Hf6wmeD4EH4/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/Hf6wmeD4EH4?autoplay=1&mute=1&controls=0&loop=1&playlist=Hf6wmeD4EH4&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/_Qedgb6NJddoYcOSjSW_uRUqwKjryGCBJSYFXB_07UavW42L_49n7fVp_ZlQdyqlwH-9iz6n=s88-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Basaasadii Cuqdada u Qaaday Dalkeeda | Walaalkeed-na Shirqooshay |</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>MARACADDE SHOW</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>76K views</span>
+                          <span>.</span>
+                          <span>1 Dec 2025</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=ZGWE_j72mdA" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/ZGWE_j72mdA/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/ZGWE_j72mdA?autoplay=1&mute=1&controls=0&loop=1&playlist=ZGWE_j72mdA&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/pl_KNBH9tmI0aeVGvLsLqFCNkK2yJG18h1iLXcyTB0we9eU84BSvFC9rIpa80e3-YEX3_GyJ-w=s88-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>Inside My Week as a Software Engineer | Johannesburg South Africa</p>
+                          <div class="posted-by">
+                          <span>Nkosinathi Sibiya</span>
+                        <div class="views-date">
+                          <span>4K views</span>
+                          <span>.</span>
+                          <span>Feb 28, 2026</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=e9HXmMnUEdE&pp=ugUEEgJlbg%3D%3D" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/e9HXmMnUEdE/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/e9HXmMnUEdE?autoplay=1&mute=1&controls=0&loop=1&playlist=e9HXmMnUEdE&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/ytc/AIdro_k1TJF0hhPG6pPrOH-xAeLMGXMpkBtVmES06mkXUfoZcWI=s88-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>The Devil Wears Prada 2 | Official Trailer</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>20th Century Studios</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>13.3M views</span>
+                          <span>.</span>
+                          <span>Feb 1, 2026</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=aoag03mSuXQ" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/aoag03mSuXQ/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/aoag03mSuXQ?autoplay=1&mute=1&controls=0&loop=1&playlist=aoag03mSuXQ&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s88-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>The Internet Was Weeks Away From Disaster and No One Knew</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Veritasium</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>8.1M views</span>
+                          <span>.</span>
+                          <span>Feb 25, 2026</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+              <div class="video">
+                  <div class="thumbnail">
+                      <a class="thumbnail-link" href="https://www.youtube.com/watch?v=fqRQjb9O4Ls" target="_blank" rel="noopener noreferrer">
+                          <img src="https://i.ytimg.com/vi/fqRQjb9O4Ls/hqdefault.jpg" alt="">
+                          <iframe class="hover-preview" src="https://www.youtube.com/embed/fqRQjb9O4Ls?autoplay=1&mute=1&controls=0&loop=1&playlist=fqRQjb9O4Ls&modestbranding=1&rel=0&playsinline=1" title="Video preview" loading="eager" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                      </a>
+                  </div>
+                  <div class="details">
+                      <div class="profile">
+                          <img src="https://yt3.ggpht.com/YhUDOVxaMD6vOWZ6DHdpjuf0mEnaAjIkjMUlaQf7dIVz0WCkyydG0taWFGm2zjze7kN3vHiLsw=s88-c-k-c0x00ffffff-no-rj" alt="">
+                      </div>
+                      <div class="video-details">
+                          <p>RAYE | CHICKEN SHOP DATE</p>
+                          <div class="posted-by">
+                          <span class="channel-line">
+                            <span>Amelia Dimoldenberg</span>
+                            <span class="verified-badge" aria-label="Verified channel">
+                              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z"></path>
+                              </svg>
+                            </span>
+                          </span>
+                        <div class="views-date">
+                          <span>1.5M views</span>
+                          <span>.</span>
+                          <span>Jun 7, 2024</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+    </div>
+
+      </div>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
